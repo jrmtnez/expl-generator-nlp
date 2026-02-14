@@ -1,0 +1,187 @@
+----- INTERMEDIATE EXPLANATIONS EVALUATION -----
+
+INFO:hnfc:
+INFO:hnfc:Results for model o_gemma3 evaluated with o_gemma3_27b
+INFO:hnfc:
+INFO:hnfc:Items to evaluate:                126
+INFO:hnfc:Sentence count:                   369
+INFO:hnfc:non_contradiction_auto:           123 :  97.62%
+INFO:hnfc:coverage_auto:                    118 :  93.65%
+INFO:hnfc:Triplets to evaluate:             665
+INFO:hnfc:non_contradiction_auto:           584 :  87.82%
+INFO:hnfc:additional_elements_error_auto:   482 :  72.48%
+INFO:hnfc:misuse_unreliable_evidence_auto:  656 :  98.65%
+INFO:hnfc:Average:                          791 :  90.04%
+INFO:hnfc:
+INFO:hnfc:
+INFO:hnfc:Results for model o_gemma3 evaluated with o_deepseek_r1_32b
+INFO:hnfc:
+INFO:hnfc:Items to evaluate:                126
+INFO:hnfc:Sentence count:                   369
+INFO:hnfc:non_contradiction_auto:           121 :  96.03%
+INFO:hnfc:coverage_auto:                     63 :  50.00%
+INFO:hnfc:Triplets to evaluate:             665
+INFO:hnfc:non_contradiction_auto:           469 :  70.53%
+INFO:hnfc:additional_elements_error_auto:   575 :  86.47%
+INFO:hnfc:misuse_unreliable_evidence_auto:  615 :  92.48%
+INFO:hnfc:Average:                          791 :  79.10%
+INFO:hnfc:
+INFO:hnfc:
+INFO:hnfc:Results for model deepseekr1 evaluated with o_gemma3_27b
+INFO:hnfc:
+INFO:hnfc:Items to evaluate:                126
+INFO:hnfc:Sentence count:                   369
+INFO:hnfc:non_contradiction_auto:           108 :  85.71%
+INFO:hnfc:coverage_auto:                     99 :  78.57%
+INFO:hnfc:Triplets to evaluate:             839
+INFO:hnfc:non_contradiction_auto:           696 :  82.96%
+INFO:hnfc:additional_elements_error_auto:   558 :  66.51%
+INFO:hnfc:misuse_unreliable_evidence_auto:  816 :  97.26%
+INFO:hnfc:Average:                          965 :  82.20%
+INFO:hnfc:
+INFO:hnfc:
+INFO:hnfc:Results for model deepseekr1 evaluated with o_deepseek_r1_32b
+INFO:hnfc:
+INFO:hnfc:Items to evaluate:                126
+INFO:hnfc:Sentence count:                   369
+INFO:hnfc:non_contradiction_auto:           108 :  85.71%
+INFO:hnfc:coverage_auto:                     57 :  45.24%
+INFO:hnfc:Triplets to evaluate:             839
+INFO:hnfc:non_contradiction_auto:           565 :  67.34%
+INFO:hnfc:additional_elements_error_auto:   675 :  80.45%
+INFO:hnfc:misuse_unreliable_evidence_auto:  766 :  91.30%
+INFO:hnfc:Average:                          965 :  74.01%
+INFO:hnfc:
+INFO:hnfc:
+INFO:hnfc:Results for model o_deepseekr1 evaluated with o_gemma3_27b
+INFO:hnfc:
+INFO:hnfc:Items to evaluate:                126
+INFO:hnfc:Sentence count:                   369
+INFO:hnfc:non_contradiction_auto:           125 :  99.21%
+INFO:hnfc:coverage_auto:                    115 :  91.27%
+INFO:hnfc:Triplets to evaluate:             656
+INFO:hnfc:non_contradiction_auto:           584 :  89.02%
+INFO:hnfc:additional_elements_error_auto:   451 :  68.75%
+INFO:hnfc:misuse_unreliable_evidence_auto:  644 :  98.17%
+INFO:hnfc:Average:                          782 :  89.28%
+INFO:hnfc:
+INFO:hnfc:
+INFO:hnfc:Results for model o_deepseekr1 evaluated with o_deepseek_r1_32b
+INFO:hnfc:
+INFO:hnfc:Items to evaluate:                126
+INFO:hnfc:Sentence count:                   369
+INFO:hnfc:non_contradiction_auto:           123 :  97.62%
+INFO:hnfc:coverage_auto:                     63 :  50.00%
+INFO:hnfc:Triplets to evaluate:             656
+INFO:hnfc:non_contradiction_auto:           472 :  71.95%
+INFO:hnfc:additional_elements_error_auto:   568 :  86.59%
+INFO:hnfc:misuse_unreliable_evidence_auto:  628 :  95.73%
+INFO:hnfc:Average:                          782 :  80.38%
+INFO:hnfc:
+
+----- FINAL EXPLANATIONS EVALUATION -----
+
+INFO : 
+INFO : -----------------------------------------------
+INFO : gpt-4.1-2025-04-14 evaluated with o_gemma3_27b
+INFO : -----------------------------------------------
+INFO : items_to_evaluate:                  126
+INFO : item_non_contradiction:             125 :  99.21%
+INFO : item_non_redundancy:                105 :  83.33%
+INFO : item_coverage:                       60 :  47.62%
+INFO : item_coverage_main_argument:        108 :  85.71%
+INFO : item_coverage_sum_perc:             118 :  72.81%
+INFO : item_coverage_compensated:          101 :  80.16%
+INFO : item_coverage_compensated_sum_perc: 101 :  95.09%
+INFO : Average (1+2+4):                    113 :  89.42%
+INFO : 
+INFO : -----------------------------------------------
+INFO : gpt-4.1-2025-04-14 evaluated with o_deepseek_r1_32b
+INFO : -----------------------------------------------
+INFO : items_to_evaluate:                  126
+INFO : item_non_contradiction:             123 :  97.62%
+INFO : item_non_redundancy:                100 :  79.37%
+INFO : item_coverage:                       33 :  26.19%
+INFO : item_coverage_main_argument:         75 :  59.52%
+INFO : item_coverage_sum_perc:             125 :  72.97%
+INFO : item_coverage_compensated:           93 :  73.81%
+INFO : item_coverage_compensated_sum_perc:  93 :  92.54%
+INFO : Average (1+2+4):                     99 :  78.84%
+INFO : 
+INFO : -----------------------------------------------
+INFO : o_gemma3 evaluated with o_gemma3_27b
+INFO : -----------------------------------------------
+INFO : items_to_evaluate:                  126
+INFO : item_non_contradiction:             123 :  97.62%
+INFO : item_non_redundancy:                101 :  80.16%
+INFO : item_coverage:                       34 :  26.98%
+INFO : item_coverage_main_argument:         96 :  76.19%
+INFO : item_coverage_sum_perc:             107 :  50.37%
+INFO : item_coverage_compensated:           87 :  69.05%
+INFO : item_coverage_compensated_sum_perc:  87 :  91.01%
+INFO : Average (1+2+4):                    107 :  84.66%
+INFO : 
+INFO : -----------------------------------------------
+INFO : o_gemma3 evaluated with o_deepseek_r1_32b
+INFO : -----------------------------------------------
+INFO : items_to_evaluate:                  126
+INFO : item_non_contradiction:             116 :  92.06%
+INFO : item_non_redundancy:                 77 :  61.11%
+INFO : item_coverage:                       10 :   7.94%
+INFO : item_coverage_main_argument:         40 :  31.75%
+INFO : item_coverage_sum_perc:             118 :  55.02%
+INFO : item_coverage_compensated:           76 :  60.32%
+INFO : item_coverage_compensated_sum_perc:  76 :  86.94%
+INFO : Average (1+2+4):                     78 :  61.64%
+INFO : 
+INFO : -----------------------------------------------
+INFO : deepseekr1 evaluated with o_gemma3_27b
+INFO : -----------------------------------------------
+INFO : items_to_evaluate:                  126
+INFO : item_non_contradiction:             114 :  90.48%
+INFO : item_non_redundancy:                 93 :  73.81%
+INFO : item_coverage:                       28 :  22.22%
+INFO : item_coverage_main_argument:         79 :  62.70%
+INFO : item_coverage_sum_perc:              92 :  45.72%
+INFO : item_coverage_compensated:           76 :  60.32%
+INFO : item_coverage_compensated_sum_perc:  76 :  87.33%
+INFO : Average (1+2+4):                     95 :  75.66%
+INFO : 
+INFO : -----------------------------------------------
+INFO : deepseekr1 evaluated with o_deepseek_r1_32b
+INFO : -----------------------------------------------
+INFO : items_to_evaluate:                  126
+INFO : item_non_contradiction:             110 :  87.30%
+INFO : item_non_redundancy:                 78 :  61.90%
+INFO : item_coverage:                        9 :   7.14%
+INFO : item_coverage_main_argument:         39 :  30.95%
+INFO : item_coverage_sum_perc:             102 :  45.58%
+INFO : item_coverage_compensated:           84 :  66.67%
+INFO : item_coverage_compensated_sum_perc:  84 :  90.00%
+INFO : Average (1+2+4):                     76 :  60.05%
+INFO : 
+INFO : -----------------------------------------------
+INFO : o_deepseekr1 evaluated with o_gemma3_27b
+INFO : -----------------------------------------------
+INFO : items_to_evaluate:                  126
+INFO : item_non_contradiction:             121 :  96.03%
+INFO : item_non_redundancy:                106 :  84.13%
+INFO : item_coverage:                       27 :  21.43%
+INFO : item_coverage_main_argument:         89 :  70.63%
+INFO : item_coverage_sum_perc:              95 :  46.82%
+INFO : item_coverage_compensated:           64 :  50.79%
+INFO : item_coverage_compensated_sum_perc:  64 :  84.62%
+INFO : Average (1+2+4):                    105 :  83.60%
+INFO : 
+INFO : -----------------------------------------------
+INFO : o_deepseekr1 evaluated with o_deepseek_r1_32b
+INFO : -----------------------------------------------
+INFO : items_to_evaluate:                  126
+INFO : item_non_contradiction:             116 :  92.06%
+INFO : item_non_redundancy:                 83 :  65.87%
+INFO : item_coverage:                        7 :   5.56%
+INFO : item_coverage_main_argument:         39 :  30.95%
+INFO : item_coverage_sum_perc:             108 :  48.68%
+INFO : item_coverage_compensated:           63 :  50.00%
+INFO : item_coverage_compensated_sum_perc:  63 :  81.64%
+INFO : Average (1+2+4):                     79 :  62.96%
