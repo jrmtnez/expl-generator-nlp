@@ -37,13 +37,4 @@ Models DeepSeek R1 32B and Gemma 3 27B IT are used for the evaluation.
 
 ## License and Disclaimer
 Please see the LICENSE file for details. Downloading data indicates your acceptance of our disclaimer.
-
-## Citation
-```bibtex
-@article{martinez-rico_generating_2025,
-	title = {Generating {Explanations} for {Non}-explanatory {Fake} {News} {Detection} {Systems}},
-	language = {en},
-	author = {Martinez-Rico, Juan R and Martinez-Romo, Juan and Araujo, Lourdes},
-	year = {2025}
-}
 ```
